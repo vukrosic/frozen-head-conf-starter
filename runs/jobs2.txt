@@ -1,0 +1,9 @@
+python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze l0 --ffrac 0.5 --tag l0_50
+python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze l1 --ffrac 0.5 --tag l1_50
+python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze emb --ffrac 0.5 --tag emb_50
+python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze l0 --ffrac 1.0 --tag l0_1.0
+python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze l1 --ffrac 1.0 --tag l1_1.0
+python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze head --ffrac 0.5 --framp 0.2 --tag fix_ramp02
+python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze head --ffrac 0.5 --gmult head=0.25 --tag fix_m025
+python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze head --ffrac 0.5 --gmult head=2 --tag fix_m2
+python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --freeze head --ffrac 0.5 --gmult head=0.25 --elr 0.08 --tag fix_m025_e08

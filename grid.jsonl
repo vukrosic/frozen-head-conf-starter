@@ -1,0 +1,9 @@
+{"tag": "ctl", "cmd": "python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --tag grid_ctl", "metric": "val", "expected": 4.0809, "tol": 0.02}
+{"tag": "head_50", "cmd": "python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze head --ffrac 0.5 --tag grid_head_50", "metric": "val", "expected": 4.1998, "tol": 0.02}
+{"tag": "head_1.0", "cmd": "python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze head --ffrac 1.0 --tag grid_head_1.0", "metric": "val", "expected": 5.4277, "tol": 0.02}
+{"tag": "l0_50", "cmd": "python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze l0 --ffrac 0.5 --tag grid_l0_50", "metric": "val", "expected": 4.0834, "tol": 0.02}
+{"tag": "l0_1.0", "cmd": "python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze l0 --ffrac 1.0 --tag grid_l0_1.0", "metric": "val", "expected": 4.095, "tol": 0.02}
+{"tag": "emb_50", "cmd": "python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze emb --ffrac 0.5 --tag grid_emb_50", "metric": "val", "expected": 4.1475, "tol": 0.02}
+{"tag": "fix_ramp02", "cmd": "python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze head --ffrac 0.5 --framp 0.2 --tag grid_fix_ramp02", "metric": "val", "expected": 4.1675, "tol": 0.02}
+{"tag": "fix_rewarm05", "cmd": "python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze head --ffrac 0.5 --restart 0.5 --rcool1 0 --rewarm 0.05 --tag grid_fix_rewarm05", "metric": "val", "expected": 4.1875, "tol": 0.02}
+{"tag": "fix_m025", "cmd": "python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze head --ffrac 0.5 --gmult head=0.25 --tag grid_fix_m025", "metric": "val", "expected": 4.1584, "tol": 0.02}

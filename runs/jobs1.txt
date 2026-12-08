@@ -1,0 +1,8 @@
+python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --tag ctl
+python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze head --ffrac 0.5 --tag head_50
+python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze head --ffrac 0.1 --tag head_0.1
+python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze head --ffrac 0.25 --tag head_0.25
+python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze head --ffrac 0.75 --tag head_0.75
+python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze head --ffrac 1.0 --tag head_1.0
+python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze emb --ffrac 0.25 --tag emb_0.25
+python3 ob.py --width 64 --layers 2 --steps 200 --lr 0.01 --elr 0.04 --freeze emb --ffrac 1.0 --tag emb_1.0

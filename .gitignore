@@ -1,0 +1,14 @@
+*.pt
+*.npz
+__pycache__/
+paper-conf/*.aux
+paper-conf/*.log
+testbed/data*/
+testbed/results.jsonl
+
+# LaTeX build files
+*.aux
+*.fls
+*.fdb_latexmk
+*.out
+*.synctex.gz
